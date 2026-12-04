@@ -73,7 +73,7 @@ export default function SEOHead() {
         {JSON.stringify({
           '@context': 'https://schema.org',
           '@type': 'Organization',
-          name: 'GEMBA Team EOOD',
+          name: 'GEMBA EOOD',
           url: 'https://gembateam.com',
           logo: 'https://gembateam.com/logo.svg',
           description: pageMeta.desc,

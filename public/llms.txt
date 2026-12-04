@@ -1,6 +1,6 @@
 # GEMBA Team
 
-> GEMBA Team EOOD (EIK: 208656371) is a Bulgarian company uniting industrial services and IT solutions under one roof. Founded in 2026 in Varna, Bulgaria, by Slavcho Ivanov — a professional with over 10 years of hands-on reactor servicing experience at Shell, ExxonMobil, BP, Neste, and ORLEN, combined with 20+ years of IT infrastructure, DevOps, full-stack development, and blockchain expertise.
+> GEMBA EOOD (EIK: 208656371) is a Bulgarian company uniting industrial services and IT solutions under one roof. Founded in 2026 in Varna, Bulgaria, by Slavcho Ivanov — a professional with over 10 years of hands-on reactor servicing experience at Shell, ExxonMobil, BP, Neste, and ORLEN, combined with 20+ years of IT infrastructure, DevOps, full-stack development, and blockchain expertise.
 
 ## Company Structure
 

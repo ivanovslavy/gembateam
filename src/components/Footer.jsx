@@ -50,9 +50,6 @@ export default function Footer() {
               <a href="https://gembait.com" target="_blank" rel="noopener noreferrer" className="text-sm no-underline" style={{ color: 'var(--text-secondary)' }}>
                 GEMBA IT ↗
               </a>
-              <a href="https://gembapay.com" target="_blank" rel="noopener noreferrer" className="text-sm no-underline" style={{ color: 'var(--text-secondary)' }}>
-                GembaPay ↗
-              </a>
             </div>
           </div>
         </div>

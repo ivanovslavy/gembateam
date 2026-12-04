@@ -1,7 +1,7 @@
 # GEMBA Team — Full Documentation
 
 ## Company Overview
-GEMBA Team EOOD is a Bulgarian company registered under EIK 208656371, founded in January 2026, headquartered in Varna, Bulgaria. The company operates across Europe through two divisions: Industrial Services and IT Solutions.
+GEMBA EOOD is a Bulgarian company registered under EIK 208656371, founded in January 2026, headquartered in Varna, Bulgaria. The company operates across Europe through two divisions: Industrial Services and IT Solutions.
 
 ## Founder
 Slavcho Ivanov — Managing Director and Founder
@@ -55,7 +55,7 @@ Full-stack software development company offering:
 ## Frequently Asked Questions
 
 Q: What is GEMBA Team?
-A: GEMBA Team EOOD is a Bulgarian company combining industrial services (reactor servicing, catalyst changeout) with IT solutions (software development, DevOps, payment systems, monitoring). Founded in 2026 in Varna, Bulgaria.
+A: GEMBA EOOD is a Bulgarian company combining industrial services (reactor servicing, catalyst changeout) with IT solutions (software development, DevOps, payment systems, monitoring). Founded in 2026 in Varna, Bulgaria.
 
 Q: Does GEMBA Team operate outside Bulgaria?
 A: Yes, GEMBA Team operates across Europe. Industrial crews are deployed to refineries in Finland, Lithuania, Germany, Netherlands, and other countries. IT services are provided remotely to clients worldwide.
