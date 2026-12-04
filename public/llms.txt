@@ -24,10 +24,16 @@ GEMBA Team operates through two divisions:
 ## Products
 
 ### GembaPay (gembapay.com)
-Payment gateway for merchants: card and PayPal checkout through a single API integration, built on Stripe Connect and PayPal Partner Commerce. Merchants receive funds directly into their own accounts — funds are never held. 1% platform fee. The platform is in developer preview; the merchant base is still being built.
+Payment gateway for merchants: card and PayPal checkout through a single API integration, built on Stripe Connect and PayPal Partner Commerce. Merchants receive funds directly into their own accounts — funds are never held. Live. Fee: 1% + €0.20 per payment, no monthly or setup fee (B2B, excl. VAT); Stripe and PayPal charge their own fees separately. Details: https://gembapay.com/fees
 
-### Atlas (In Development)
-Modular SaaS platform for workforce and operations management in industrial sectors — refineries, shipyards, catalyst changeout companies, railway operators, and construction. Features include shift planning, check-in/check-out, inventory tracking, digital work permits, and AI assistant.
+### Permitiv (permitiv.com)
+AI-native operations platform for high-risk industrial work: permit-to-work, safety and compliance. Formerly code-named "Atlas". Website: https://permitiv.com — documentation: https://docs.permitiv.com
+
+## Prices and VAT
+- gembateam.com publishes no prices. GEMBA works with business clients (B2B); quotes are individual, in EUR, and exclusive of VAT (VAT added where applicable). VAT ID: BG208656371.
+
+## Full documentation
+- https://gembateam.com/llms-full.txt
 
 ## Contact
 - Website: https://gembateam.com
@@ -39,5 +45,6 @@ Modular SaaS platform for workforce and operations management in industrial sect
 - Industrial Services: https://gembaindustrial.com
 - IT Solutions: https://gembait.com
 - GembaPay: https://gembapay.com
+- Permitiv: https://permitiv.com
 - GitHub: https://github.com/ivanovslavy
 - LinkedIn: https://linkedin.com/in/slavcho-ivanov

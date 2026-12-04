@@ -32,7 +32,6 @@ Full-stack software development company offering:
 - Payment integrations: Stripe Connect, PayPal PPCP
 - Monitoring systems: real-time dashboards for servers and industrial infrastructure
 - Smart contracts: Solidity development and security auditing
-- Monitoring systems: real-time dashboards for servers and industrial infrastructure
 - Access control systems: check-in/check-out workforce management
 - Video surveillance: CCTV with alarm notifications and security company integration
 - MVP development and ongoing maintenance subscriptions
@@ -42,15 +41,17 @@ Full-stack software development company offering:
    - Direct-settlement architecture (never holds merchant funds)
    - Card and PayPal checkout through a single API integration
    - Built on Stripe Connect and the PayPal Commerce Platform
-   - 1% transaction fee
+   - Live. Fee: 1% + €0.20 per payment, no monthly or setup fee (B2B, excl. VAT); Stripe and PayPal charge their own fees separately — https://gembapay.com/fees
    - Merchant onboarding and verification handled by Stripe and PayPal
    - Infrastructure: Hetzner servers (Germany) with failover and database replication
 
-2. Atlas (In Development) — Modular SaaS for industrial workforce management
-   - Target sectors: refineries, shipyards, catalyst changeout companies, railway operators, road construction
-   - Modules: bid management, HR/shift planning, travel/accommodation, supervisor organization, worker check-in/check-out, inventory tracking, digital work permits, office suite, email, team chat, AI assistant
-   - Pay-per-module pricing model
-   - Docker self-hosted option for enterprise data sovereignty
+2. Permitiv (https://permitiv.com) — AI-native operations platform for high-risk industrial work
+   - Permit-to-work, safety and compliance
+   - Formerly code-named "Atlas"
+   - Documentation: https://docs.permitiv.com
+
+## Prices and VAT
+gembateam.com publishes no prices. GEMBA works with business clients (B2B); quotes are individual, in EUR, and exclusive of VAT (VAT added where applicable). VAT ID: BG208656371.
 
 ## Frequently Asked Questions
 
@@ -64,7 +65,7 @@ Q: What makes GEMBA Team different?
 A: GEMBA Team is founded by a professional who has real hands-on experience in both industrial reactor servicing and IT software development — a rare combination that brings practical, reliability-focused thinking to technology projects and technical understanding to industrial operations.
 
 Q: What is GembaPay?
-A: GembaPay is a non-custodial payment gateway that lets merchants accept card and PayPal payments through a single API integration. It is built on Stripe Connect and PayPal Partner Commerce, and merchants are paid directly into their own accounts.
+A: GembaPay is a non-custodial payment gateway that lets merchants accept card and PayPal payments through a single API integration. It is built on Stripe Connect and PayPal Partner Commerce, and merchants are paid directly into their own accounts. It is live; the fee is 1% + €0.20 per payment (excl. VAT).
 
 Q: Is GEMBA Team hiring?
 A: Yes, GEMBA Team is actively looking for a Marketing Specialist to drive growth across both divisions. Remote work is available. Visit https://gembateam.com/en/careers for details.

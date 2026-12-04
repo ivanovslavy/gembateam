@@ -70,3 +70,23 @@ for (const p of PAGES) {
   n++;
 }
 console.log(`generated ${n} OG cards in public/og/`);
+
+// Raster icons from public/favicon.svg (iOS and Google need PNG, not SVG):
+//   public/apple-touch-icon.png  180x180, white ground (iOS fills transparency with black)
+//   public/logo.png              512x512, used as the Organization logo in JSON-LD
+{
+  const PUB = path.join(ROOT, 'public');
+  const fav = fs.readFileSync(path.join(PUB, 'favicon.svg'), 'utf-8');
+  const inner = fav.replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '');
+  const padded = `<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#ffffff"/>
+  <g transform="translate(40 40) scale(0.84375)">${inner}</g>
+</svg>
+`;
+  const tmp = path.join(OUT, '.apple-touch.svg');
+  fs.writeFileSync(tmp, padded, 'utf-8');
+  execFileSync('rsvg-convert', ['-w', '180', '-h', '180', tmp, '-o', path.join(PUB, 'apple-touch-icon.png')]);
+  fs.rmSync(tmp);
+  execFileSync('rsvg-convert', ['-w', '512', '-h', '512', path.join(PUB, 'favicon.svg'), '-o', path.join(PUB, 'logo.png')]);
+  console.log('  apple-touch-icon.png (180x180), logo.png (512x512)');
+}

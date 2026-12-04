@@ -1,7 +1,7 @@
 # GEMBA Team — Where Industry Meets Innovation
 
-Marketing site for **GEMBA Team** — uniting decades of heavy‑industry expertise with
-modern technology and software delivery.
+Marketing site for **GEMBA Team** — uniting 10+ years of hands‑on refinery reactor work with
+20+ years in IT, modern technology and software delivery.
 
 🌐 **Live:** https://gembateam.com
 
