@@ -54,6 +54,23 @@ The site is built to `dist/` and served by `server.cjs` behind Apache (reverse p
 with TLS terminated through Cloudflare (Full strict). Secrets live only in a local,
 untracked `.env` file.
 
+## Share cards (og:image) — automatic
+
+Every page has its **own** share card in its **own** language (`og/<lang>/<page>.png?v=N`).
+Nothing is committed; `npm run build` makes them:
+
+1. `scripts/generate-og-images.mjs --out dist/og` draws one 1200×630 card per route and
+   language from the page's own title/description in `src/seo/meta.js` (flat background +
+   palette PNG, ~10–30 KB — WhatsApp shows the big preview only for light images).
+2. `src/seo/meta.js` holds `ogFile()` / `ogImage()` and `OG_VERSION` (the `?v=N` cache-buster);
+   prerender and SEOHead use the same functions. Change the design → bump `OG_VERSION`.
+3. `scripts/check-og.mjs` runs last and **fails the build** if a sitemap URL or any other
+   indexable page has no card, shares one, or the card is missing, over 100 KB, not 1200×630,
+   or og:image:type / twitter:image / `?v=` do not match.
+
+A new page or language added to `src/seo/meta.js` gets its card on the next build.
+`node scripts/generate-og-images.mjs --icons` re-draws `public/apple-touch-icon.png` and `public/logo.png`.
+
 ## License
 
 Released under the [MIT License](./LICENSE).

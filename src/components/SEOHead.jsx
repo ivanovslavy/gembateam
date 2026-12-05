@@ -27,12 +27,12 @@ export default function SEOHead() {
     setAttr('meta[property="og:url"]', 'content', url);
     setAttr('meta[property="og:title"]', 'content', m.title);
     setAttr('meta[property="og:description"]', 'content', m.desc);
-    setAttr('meta[property="og:image"]', 'content', ogImage(page));
+    setAttr('meta[property="og:image"]', 'content', ogImage(page, lang));
     setAttr('meta[property="og:image:alt"]', 'content', m.title);
     setAttr('meta[property="og:locale"]', 'content', OG_LOCALE[lang]);
     setAttr('meta[name="twitter:title"]', 'content', m.title);
     setAttr('meta[name="twitter:description"]', 'content', m.desc);
-    setAttr('meta[name="twitter:image"]', 'content', ogImage(page));
+    setAttr('meta[name="twitter:image"]', 'content', ogImage(page, lang));
     setAttr('meta[name="twitter:image:alt"]', 'content', m.title);
   }, [pathname]);
 

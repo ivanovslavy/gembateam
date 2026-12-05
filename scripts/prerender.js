@@ -67,7 +67,7 @@ function breadcrumbLd(lang, page) {
 function buildHeadBlock(lang, page) {
   const m = META[lang][page];
   const url = `${BASE_URL}${pathFor(lang, page)}`;
-  const img = ogImage(page);
+  const img = ogImage(page, lang);
   const alternates = LANGS.map(
     (l) => `    <link rel="alternate" hreflang="${l}" href="${BASE_URL}${pathFor(l, page)}" />`,
   ).join('\n');
