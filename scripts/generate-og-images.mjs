@@ -122,7 +122,7 @@ async function main() {
       const parts = String(m.title).split(' — ');
       // home: "GEMBA Team — Where Industry Meets Innovation" → headline is the part after the brand
       const title = page === 'home' ? parts.slice(1).join(' — ') || parts[0] : parts[0];
-      const eyebrow = page === 'home' ? 'GEMBA EOOD' : String(CRUMB[lang][page]).toUpperCase();
+      const eyebrow = page === 'home' ? 'GEMBA LTD' : String(CRUMB[lang][page]).toUpperCase();
       const file = path.join(OUT, ogFile(lang, page).replace(/^og\//, ''));
       fs.mkdirSync(path.dirname(file), { recursive: true });
       const buf = await sharp(Buffer.from(cardSvg({ eyebrow, title, desc: m.desc })))

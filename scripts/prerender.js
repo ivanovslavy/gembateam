@@ -30,7 +30,7 @@ function servicesLd(lang) {
     eligibleCustomerType: 'https://schema.org/Business',
     priceSpecification: { '@type': 'PriceSpecification', priceCurrency: 'EUR', valueAddedTaxIncluded: false },
   };
-  const provider = { '@type': 'Organization', name: 'GEMBA EOOD', url: BASE_URL };
+  const provider = { '@type': 'Organization', name: 'GEMBA LTD', url: BASE_URL };
   return {
     '@context': 'https://schema.org',
     '@graph': [
@@ -77,7 +77,7 @@ function buildHeadBlock(lang, page) {
   return [
     `    <title>${escapeAttr(m.title)}</title>`,
     `    <meta name="description" content="${escapeAttr(m.desc)}" />`,
-    `    <meta name="author" content="GEMBA EOOD" />`,
+    `    <meta name="author" content="GEMBA LTD" />`,
     `    <meta name="robots" content="index, follow" />`,
     `    <link rel="canonical" href="${url}" />`,
     alternates,
